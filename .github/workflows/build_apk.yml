@@ -13,10 +13,15 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up Flutter
-        uses: subosito/flutter-action@v2
+      - name: Set up Java
+        uses: actions/setup-java@v4
         with:
-          flutter-version: 'stable'
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: flutter-actions/setup-flutter@v4
+        with:
           channel: 'stable'
 
       - name: Install dependencies
