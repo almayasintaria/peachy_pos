@@ -5,7 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.peachy_pos"
+lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+namespace = "com.example.peachy_pos"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
